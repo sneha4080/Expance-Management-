@@ -89,5 +89,3 @@ The app provides real-time balance calculation, transaction history, and graphic
 
 ## 1️⃣ Clone the Repository
 
-```bash
-git clone https://github.com/vishalsingh0226/Expense-Tracker-App.git
